@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0.0",
+  "version": "1.0.0",
+  "date": "2026-12-30",
+  "status": "catalog_materials_and_explorer",
+  "expected_model_count": 600,
+  "occupancy_counts": {
+    "residential": 345,
+    "office": 255
+  },
+  "tables": {
+    "models": "published",
+    "building_properties": "published",
+    "floors": "published",
+    "modes": "published",
+    "analysis_cases": "published",
+    "spectra": "published",
+    "responses": "published",
+    "materials_floor": "published",
+    "materials_building": "published",
+    "images": "published"
+  },
+  "missing_values": "SQL NULL; zero means a verified numerical zero",
+  "response_coordinates": "original_XY",
+  "data_license": "CC-BY-4.0",
+  "seismic_design_intensities": [
+    6,
+    7,
+    8
+  ],
+  "illustrations": {
+    "model_count": 8,
+    "drift_record_count": 628,
+    "building_figure": "../assets/building-models.png",
+    "drift_figure": "../assets/drift-profiles.png",
+    "full_response_table": false,
+    "drift_plot_unit": "percent",
+    "modal_record_count": 8,
+    "model_ids": [
+      "TB0103",
+      "TB0162",
+      "TB0272",
+      "TB0361",
+      "TB0129",
+      "TB0245",
+      "TB0578",
+      "TB0400"
+    ],
+    "profiles_view": "illustration_profiles",
+    "cases_view": "illustration_cases",
+    "modes_view": "illustration_modes",
+    "selection": "../examples/data/illustrations.json"
+  },
+  "value_convention": "stored_values",
+  "material_quantities": {
+    "building_count": 600,
+    "storey_count": 23393,
+    "definition": "../docs/en/material-quantities.md"
+  },
+  "available_response_quantities": [
+    "idr",
+    "acceleration"
+  ],
+  "pending_response_quantities": [
+    "displacement"
+  ],
+  "acceleration_definition": "equivalent_inertia",
+  "table_counts": {
+    "building_properties": 600,
+    "floors": 23393,
+    "modes": 3000,
+    "analysis_cases": 600,
+    "spectra": 152944,
+    "responses": 93572,
+    "images": 600,
+    "materials_building": 600,
+    "materials_floor": 23393
+  },
+  "explorer": {
+    "source": "../web/index.html",
+    "model_count": 600,
+    "image_count": 600,
+    "responses": [
+      "idr",
+      "floor_acceleration"
+    ]
+  },
+  "response_context": {
+    "earthquake_level": "DBE",
+    "response_type": "elastic",
+    "analysis_method": "response_spectrum"
+  },
+  "storage": {
+    "format": "sqlite",
+    "file": "buildings.sqlite3"
+  }
+}

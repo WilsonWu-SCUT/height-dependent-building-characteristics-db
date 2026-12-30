@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the repository and the exact release or commit you use."
+title: "Tall Building Database of Height-Dependent Structural Characteristics"
+type: software
+authors:
+  - family-names: Wu
+    given-names: Zi-Nan
+version: 1.0.0
+date-released: 2026-12-29
+url: "https://github.com/WilsonWu-SCUT/height-dependent-building-characteristics-db"
+license: MIT
