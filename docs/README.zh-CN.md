@@ -36,6 +36,8 @@
 
 ## 数据获取与读取
 
+[**下载 v1.0.0 发布版**](https://github.com/WilsonWu-SCUT/height-dependent-building-characteristics-db/releases/tag/v1.0.0) · [SQLite 压缩包](https://github.com/WilsonWu-SCUT/height-dependent-building-characteristics-db/releases/download/v1.0.0/buildings.sqlite3.zip)
+
 正式数据保存在 [buildings.sqlite3](../data/buildings.sqlite3)，可使用 SQLite 工具、SQL 或下列 Python 读取器访问。
 数据库含 10 张数据表、metadata 元数据表及首页示例视图。建表语句见 [schema.sql](../templates/schema.sql)。
 

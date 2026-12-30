@@ -99,7 +99,7 @@ Response records identify their physical quantity, units and X/Y direction. `val
 ## Read the data
 
 The reader requires Python 3.10 or newer and has no third-party runtime dependencies.
-[**Download SQLite (.zip)**](https://height-dependent-building-db.edisonchenzy.chatgpt.site/data/buildings.sqlite3.zip) · [SQLite file](data/buildings.sqlite3) · [SQL schema](templates/schema.sql)
+[**Download v1.0.0 release**](https://github.com/WilsonWu-SCUT/height-dependent-building-characteristics-db/releases/tag/v1.0.0) · [SQLite (.zip)](https://github.com/WilsonWu-SCUT/height-dependent-building-characteristics-db/releases/download/v1.0.0/buildings.sqlite3.zip) · [SQLite file](data/buildings.sqlite3) · [SQL schema](templates/schema.sql)
 
 Extract `buildings.sqlite3` from the downloaded archive. The database contains the ten data tables, a `metadata` table and three illustration views.
 Run from the repository directory:
